@@ -1,0 +1,12 @@
+# Çekirdek diffusion yığını (kiralık GPU üzerinde kurulur)
+torch>=2.4
+diffusers>=0.32
+transformers>=4.45
+accelerate>=1.0
+sentencepiece
+protobuf
+pillow
+# Arayüz (Adım 2)
+gradio>=5
+# Geometri / depth (Adım 3)
+# depth-anything ve controlnet bağımlılıkları o adımda eklenecek
